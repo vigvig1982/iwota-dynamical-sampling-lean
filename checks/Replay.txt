@@ -1,0 +1,3 @@
+Loaded 69 project modules and located 898 theorems and lemmas.
+Importing 99 external modules. No project module is included in the base environment.
+Kernel replay succeeded for 69 modules containing 898 listed theorems and lemmas.

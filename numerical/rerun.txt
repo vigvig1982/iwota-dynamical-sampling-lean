@@ -1,0 +1,29 @@
+Section 4. Fourier first recovers the constant input [1. 1.]
+Section 3. Squared singular values at the two ends of a finite example [1.0205428 0.0041067]
+Section 5. Largest grid discrepancy for distinct trains 0.0
+Section 8. Hankel rank 3. The second clock separates the two aliased modes.
+Section 8. Joint kernel dimensions [1, 2, 2] [1, 1, 1] and generator error 3.770641493567151e-14
+Section 2. Discrete translation has critical count 32 of 64.
+Section 5. Zero residual data give scalar radius 0.7
+Section 5. Maximum absolute error in eight measured reduced moments 1.0039155047828197e-07
+Section 5. Reconstructed onset times [0.175 0.61 ]
+Section 6. Sharp target stability constant 2.236068
+Section 7. Swapping coordinates preserves the data, with both ranks two.
+Section 3. Covered coordinate energies [1. 1. 0.]
+Section 4. Identical zero records, noise 0.0625 and target values (-1.0, 1.0)
+Section 4. Limiting block input recovered [ 0.25 -0.5 ]
+Section 5. Chord discrepancy and certified upper estimate 0.00019999999966681075 0.11939247687223221
+Section 6. State magnitude, last input error 25341712.24573335 1.1920928955078125e-07
+Section 5. Measured onset, time error, radius, amplitude error and bound [8.1519607e-01 1.9607000e-04 8.3579100e-03 4.5509400e-03 5.0810420e-02]
+Section 3. Counts at R and R^(3/2) for the first three tested scales [(256, 257, 0), (65536, 65537, 0), (4294967296, 4294967297, 0)]
+Section 4. Five periods, maximum primitive, opposite peak values 0.5625 (-1.5, 1.5)
+Section 3. Block estimate and finite least eigenvalue 0.75659281 0.78629362
+Figure 1. Peak time and midpoint reading 0.27465307 0.6754095
+Figure 2. Final residual and minimum band gain 0.003966 0.31622777
+Figure 3. Magnitudes on the mixed grid, increasing row index
+0.00 0.00 0.00 0.00 0.00 0.00
+0.00 3.07 3.72 1.43 1.98 3.83
+0.00 1.63 1.98 0.76 1.05 2.04
+0.00 2.20 2.66 1.03 1.42 2.75
+0.00 2.80 3.40 1.31 1.81 3.50
+All twenty-three finite checks passed.

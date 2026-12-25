@@ -1,0 +1,4 @@
+895 declarations · combined dependencies [Classical.choice, Quot.sound, propext]
+2 declarations · combined dependencies [Quot.sound, propext]
+1 declarations · combined dependencies []
+Lean verified the dependency groups for all 898 declarations in 69 modules.

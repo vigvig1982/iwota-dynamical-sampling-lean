@@ -1,0 +1,215 @@
+name = "IWOTASampling"
+version = "9.0.0"
+defaultTargets = ["Progress", "Consequences", "Borel", "Gram", "Limits", "Scales", "Counting", "Annuli", "Blocks", "PeriodicSource", "Pairs", "Realization", "Columns", "Tails", "Localized", "Adaptive", "Radial", "Fixed", "Quadrature", "Harmonics", "Cycles", "Residues", "Profile", "Volterra", "Lifting", "Strong", "Smooth", "Convolver", "Transfer", "Periodize", "Discrete", "Recurrence", "Projection", "TailRecovery", "Bands", "Causal", "IntegerEvolution", "Flow", "Evolution", "Dense", "FrameExtensions", "Figures", "ComplexRecovery", "VariationRule", "ErrorInterval", "SingleRecord", "AnalyticWindow", "NestedTests", "OrbitWidth", "PointSpacing", "PrefixRecurrence", "CoordinateExamples", "Pictures", "Unbounded", "LiftedData", "PulseReadings", "BurstMedian", "Background", "Densities", "Nuisance", "Separation", "Nominal", "JordanExample", "Recorded", "Phases", "HalfCircle", "Duhamel", "Branch", "Snapshots"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.28.0"
+
+[[lean_lib]]
+name = "Progress"
+
+[[lean_lib]]
+name = "Consequences"
+
+[[lean_lib]]
+name = "Borel"
+
+[[lean_lib]]
+name = "Gram"
+
+[[lean_lib]]
+name = "Limits"
+
+[[lean_lib]]
+name = "Scales"
+
+[[lean_lib]]
+name = "Counting"
+
+[[lean_lib]]
+name = "Annuli"
+
+[[lean_lib]]
+name = "Blocks"
+
+[[lean_lib]]
+name = "PeriodicSource"
+
+[[lean_lib]]
+name = "Pairs"
+
+[[lean_lib]]
+name = "Realization"
+
+[[lean_lib]]
+name = "Columns"
+
+[[lean_lib]]
+name = "Tails"
+
+[[lean_lib]]
+name = "Localized"
+
+[[lean_lib]]
+name = "Adaptive"
+
+[[lean_lib]]
+name = "Radial"
+
+[[lean_lib]]
+name = "Fixed"
+
+[[lean_lib]]
+name = "Quadrature"
+
+[[lean_lib]]
+name = "Harmonics"
+
+[[lean_lib]]
+name = "Cycles"
+
+[[lean_lib]]
+name = "Residues"
+
+[[lean_lib]]
+name = "Profile"
+
+[[lean_lib]]
+name = "Volterra"
+
+[[lean_lib]]
+name = "Lifting"
+
+[[lean_lib]]
+name = "Strong"
+
+[[lean_lib]]
+name = "Smooth"
+
+[[lean_lib]]
+name = "Convolver"
+
+[[lean_lib]]
+name = "Transfer"
+
+[[lean_lib]]
+name = "Periodize"
+
+[[lean_lib]]
+name = "Discrete"
+
+[[lean_lib]]
+name = "Recurrence"
+
+[[lean_lib]]
+name = "Projection"
+
+[[lean_lib]]
+name = "TailRecovery"
+
+[[lean_lib]]
+name = "Bands"
+
+[[lean_lib]]
+name = "Causal"
+
+[[lean_lib]]
+name = "IntegerEvolution"
+
+[[lean_lib]]
+name = "Flow"
+
+[[lean_lib]]
+name = "Evolution"
+
+[[lean_lib]]
+name = "Dense"
+
+[[lean_lib]]
+name = "FrameExtensions"
+
+[[lean_lib]]
+name = "Figures"
+
+[[lean_lib]]
+name = "ComplexRecovery"
+
+[[lean_lib]]
+name = "VariationRule"
+
+[[lean_lib]]
+name = "ErrorInterval"
+
+[[lean_lib]]
+name = "SingleRecord"
+
+[[lean_lib]]
+name = "AnalyticWindow"
+
+[[lean_lib]]
+name = "NestedTests"
+
+[[lean_lib]]
+name = "OrbitWidth"
+
+[[lean_lib]]
+name = "PointSpacing"
+
+[[lean_lib]]
+name = "PrefixRecurrence"
+
+[[lean_lib]]
+name = "CoordinateExamples"
+
+[[lean_lib]]
+name = "Pictures"
+
+[[lean_lib]]
+name = "Unbounded"
+
+[[lean_lib]]
+name = "LiftedData"
+
+[[lean_lib]]
+name = "PulseReadings"
+
+[[lean_lib]]
+name = "BurstMedian"
+
+[[lean_lib]]
+name = "Background"
+
+[[lean_lib]]
+name = "Densities"
+
+[[lean_lib]]
+name = "Nuisance"
+
+[[lean_lib]]
+name = "Separation"
+
+[[lean_lib]]
+name = "Nominal"
+
+[[lean_lib]]
+name = "JordanExample"
+
+[[lean_lib]]
+name = "Recorded"
+
+[[lean_lib]]
+name = "Phases"
+
+[[lean_lib]]
+name = "HalfCircle"
+
+[[lean_lib]]
+name = "Duhamel"
+
+[[lean_lib]]
+name = "Branch"
+
+[[lean_lib]]
+name = "Snapshots"

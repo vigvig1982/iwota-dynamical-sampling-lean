@@ -1,0 +1,600 @@
+{
+ "numbered": [
+  [
+   "2.1",
+   4,
+   "Window transfer",
+   "Matched",
+   "An analytic semigroup and initial integral bounds give the adjoint evolution, sensor integrability and both frame bounds for each positive window.",
+   "The positive-time semigroup is analytic in operator norm. The sensor family is countable. No extra integrability assumption is needed at zero.",
+   "Window.transfer"
+  ],
+  [
+   "2.2",
+   5,
+   "Powers of bounded normal operators",
+   "Matched",
+   "A bounded measurable choice of argument gives frame bounds on every positive window if they hold on one.",
+   "No gap identified for the stated branch. The zero space is trivial. Remark 2.4 concerns a different branch.",
+   "Borel.normal_window Borel.principal_window"
+  ],
+  [
+   "2.3",
+   7,
+   "Sharp observation threshold",
+   "Matched",
+   "The translation group on the line, rescaled by four, has the frame property exactly for L > 1/2. The endpoint fails.",
+   "The conclusion is covered. The separate proof on the circle is listed under Other.",
+   "Threshold.sharp Threshold.obstruction"
+  ],
+  [
+   "2.4",
+   7,
+   "Unbounded logarithm and simple spectrum",
+   "Matched",
+   "Lean constructs a unitary group with a simple spectrum at time one and an unbounded measurable argument on that spectrum. The same sensors give bounds 1/5 and 1 on [0,1] and no lower bound for 0 < L < 1/2.",
+   "The proof controls modulated signals by their Fourier coefficients and dominated convergence. The lower bound 1/5 suffices and is not claimed to be optimal.",
+   "Branch.counterexample Branch.choose Branch.measurable_angles Branch.eigenline Branch.branch Branch.group Branch.continuous Branch.sensor_error Branch.long Branch.decay Branch.short"
+  ],
+  [
+   "2.5",
+   8,
+   "Endpoint for translation on the line",
+   "Matched",
+   "Lean proves the lower bound above length 2, failure through length 2 and the rescaled cutoff at 1/2.",
+   "No gap identified for the line construction.",
+   "Threshold.lower Threshold.obstruction Threshold.sharp"
+  ],
+  [
+   "3.1",
+   9,
+   "Counting at the decay scales",
+   "Matched",
+   "The counting condition is equivalent to the frame bounds for a positive Carleson spectrum with the specified weights and local sample count.",
+   "The diagonal orbit formula and spectral assumptions are inputs. The examples require separate checks.",
+   "Annuli.carleson Annuli.normalize"
+  ],
+  [
+   "3.2",
+   10,
+   "Integer blocks without natural density",
+   "Matched",
+   "The blocks satisfy the count on [R,8R]. Exact cardinalities between endpoints yield subsequential densities 2/3 and 1/3, ruling out natural density.",
+   "Each integer block includes both endpoints. The count stays constant throughout the intervening gap.",
+   "Density.limits Density.size Density.gap Density.window"
+  ],
+  [
+   "3.3",
+   11,
+   "Spanning test",
+   "Matched",
+   "Finite Gram projections, including singular Gram matrices, characterize density. The finite-coefficient test is also checked.",
+   "No gap identified in the two density tests.",
+   "Gram.complete_iff Gram.residual completeness_iff"
+  ],
+  [
+   "3.4",
+   11,
+   "Finite matrix tests for frames",
+   "Matched",
+   "A common pair of frame bounds gives nested finite witnesses. A locally finite nonnegative time set admits ordered initial segments. Both tests imply the frame property.",
+   "The ordered version uses finiteness of each initial segment through a sample. This holds for locally finite time sets in [0, ∞).",
+   "Nested.finite_tests Nested.initial_tests"
+  ],
+  [
+   "3.5",
+   12,
+   "Adaptive blocks",
+   "Matched",
+   "Lean derives the cuts, Gram row bounds and the two directions of the block criterion with threshold 2(M+6)/N.",
+   "The formal test uses quadratic forms. The bounds must hold at every block position.",
+   "Adaptive.adaptive_iff Tails.cut_spec Tails.weighted"
+  ],
+  [
+   "3.6",
+   14,
+   "Fixed width and the zero mode",
+   "Matched",
+   "The diagonal ratios follow from the weight estimates. Rescaling yields the fixed-width criterion and the time-zero row detects the zero mode.",
+   "The parameter s is −log|λ|. The model allows arbitrary phases. The generator must have nonzero projection onto the zero eigenvector when one is present.",
+   "Orbit.width Orbit.with_zero"
+  ],
+  [
+   "4.1",
+   15,
+   "Optimal periodic decoder",
+   "Matched",
+   "For each norm bound K, Lean proves the equivalent gain inequality for all Fourier modes. This yields the sharp norm √N/α.",
+   "No additional proof identified for the prescribed-bound formulation. The block and record norms matter.",
+   "Profile.sharp Harmonics.multiplier Residues.response"
+  ],
+  [
+   "4.2",
+   15,
+   "Fourier coordinates versus time rows",
+   "Matched",
+   "Two iterations give the constant pair. The negative-frequency resolvent selects the line through (−1,1). The constant row lies off that line and its negative-frequency coefficient vanishes.",
+   "Exact two-dimensional complex example with constant input.",
+   "Coordinates.fourier"
+  ],
+  [
+   "4.3",
+   15,
+   "Block criterion for a limiting input",
+   "Matched",
+   "Complex-linear block recovery holds in both directions with the same norm bound K. The contraction proof allows arbitrary initial states.",
+   "The block operator is a strict contraction. The result includes bounded complex-linear decoders with the given norm bound.",
+   "ComplexRecovery.block_criterion"
+  ],
+  [
+   "4.4",
+   16,
+   "Transient hidden by the initial state",
+   "Matched",
+   "Solving the resolvent equation gives (u/z,0) and unit gain on the circle. The two possible initial inputs still have the same complete observation record.",
+   "Unit gain for the periodic profile is compatible with loss of the transient.",
+   "Coordinates.transient transient_ambiguity"
+  ],
+  [
+   "4.5",
+   17,
+   "One-sided filter criterion",
+   "Matched",
+   "Lean verifies both implications for a fixed norm bound, all starts and every sample. The full decoder also works on bounded inputs.",
+   "The summability conditions use finite sets and pointwise sums. The paper explains the operator-norm notation.",
+   "Filters.one_sided_iff Filters.universal_iff Filters.period_independent"
+  ],
+  [
+   "4.6",
+   18,
+   "Finite filters",
+   "Matched",
+   "The finite filter telescopes at every time n for complex-linear operators. Full-state observations give the difference x(n+1) − Ax(n).",
+   "The recovery formula uses the endpoint and tap identities on the filter coefficients. The full-state formula takes B equal to the identity.",
+   "ComplexRecovery.shifted_filter ComplexRecovery.full_state"
+  ],
+  [
+   "4.7",
+   18,
+   "Simultaneous return of profiles",
+   "Matched",
+   "A common return lifts an eventual distance bound to all times on the real and integer time groups.",
+   "No gap identified for the translate condition in the paper.",
+   "joint_return extract_profile Recurrence.bohr"
+  ],
+  [
+   "4.8",
+   19,
+   "Transfer on a compact frequency set",
+   "Matched",
+   "In discrete and continuous time, stable recovery and bounded linear recovery are equivalent to a uniform lower gain on the band.",
+   "The hypotheses include stability and a compact frequency set. The separate claim on unbounded frequencies is in Remark 4.9.",
+   "IntegerEvolution.criterion RealEvolution.criterion Generator.resolvent"
+  ],
+  [
+   "4.9",
+   21,
+   "Unbounded frequencies and aliasing",
+   "Matched",
+   "The vector Fourier response of the zero-extended impulse kernel vanishes at infinity. The exact scalar gain has no positive uniform lower bound on an unbounded band. Compensated harmonics coincide at every grid time.",
+   "The Fourier integral uses angular frequencies. The scalar counterexample uses gain 1/(1+iω).",
+   "High.decay High.aliasing High.no_uniform_gain High.unit ProfileFigure.magnitude"
+  ],
+  [
+   "4.10",
+   21,
+   "Sharp error for an integrated source",
+   "Matched",
+   "The sharp radius Kh holds for a single record restricted to [−h,h]. Endpoints suffice for the upper bound. The whole-line periodic witnesses give the lower bound.",
+   "The interval has h > 0 and the noise radius is Kh²/2. The lower bound already holds with the periodic witnesses from the previous build.",
+   "SingleRecord.minimax SingleRecord.radius PeriodicSource.periodic_minimax"
+  ],
+  [
+   "4.11",
+   22,
+   "Optimal linear recovery",
+   "Matched",
+   "The norm inequality, robustness against errors and existence of a bounded linear decoder on the full Hilbert data space agree.",
+   "No closed-range hypothesis is required. No gap identified for the stated criterion.",
+   "linear_recovery robust_recovery"
+  ],
+  [
+   "4.12",
+   22,
+   "General deterministic error interval",
+   "Matched",
+   "The minimax error lies between Ω(2ε)/2 and Ω(2ε) for arbitrary forward maps and nonempty metric targets. Both bounds allow infinite suprema.",
+   "The data space is real normed. The metric target is nonempty, and rules are arbitrary deterministic functions. No continuity of the forward map is needed.",
+   "Deterministic.error_interval Deterministic.feasible_rule"
+  ],
+  [
+   "4.13",
+   23,
+   "Exact loss for real coordinates",
+   "Matched",
+   "For every radius R, the coordinatewise pair test is equivalent to the existence of a decoder with error at most R.",
+   "This fixed-radius form permits unrestricted real coordinate estimates. The general metric case is separate.",
+   "minimax_iff"
+  ],
+  [
+   "5.1",
+   24,
+   "Diameter of feasible impulses",
+   "Matched",
+   "For two residual decompositions, Lean bounds the difference by 2D + 4ε. Taking ε = 2σ gives the printed 2D + 8σ.",
+   "The result starts from residuals. The derivation from raw point readings is listed separately.",
+   "burst_stability"
+  ],
+  [
+   "5.2",
+   24,
+   "Sharp scalar radius",
+   "Matched",
+   "Upper and lower bounds give the exact minimax radius D + 2e for real scalar residuals with independent errors.",
+   "No gap identified for this model. Point measurements with correlated errors are a different question.",
+   "sharp_radius scalar_upper scalar_lower"
+  ],
+  [
+   "5.3",
+   24,
+   "Minimum spacing for point data",
+   "Matched",
+   "Above twice the grid spacing, one representative per occupied bin yields the common block bound. At and below that spacing, arbitrarily different finite trains produce identical grid records.",
+   "The upper bound uses the stated residual model. The lower example has scalar identity dynamics and signed amplitudes. Equality belongs to the collision case.",
+   "Spacing.threshold"
+  ],
+  [
+   "5.4",
+   27,
+   "Isolation by differences",
+   "Matched",
+   "The full product inequality bounds one coefficient in a sum of complex exponentials.",
+   "No gap identified in the stated inequality.",
+   "prony_isolation"
+  ],
+  [
+   "5.5",
+   28,
+   "Known decay rates",
+   "Matched",
+   "Lean derives weak moments and uniqueness of onset times and amplitudes from 2sd tests, including different initial states.",
+   "The rate list, interior margin, sensor assumptions and model for the background are inputs.",
+   "Mild.rates Tails.unknown_times Jets.recover_rates"
+  ],
+  [
+   "5.6",
+   29,
+   "One jump in noisy data",
+   "Matched",
+   "Lean carries measurement errors to the amplitude estimate and the physical-time bound under the endpoint test.",
+   "One visible jump is assumed. Confirming this from two readings would require a different result.",
+   "Mild.measured_estimate Bins.observed_time Bins.observed_ratio"
+  ],
+  [
+   "5.7",
+   30,
+   "Finite sampling rule",
+   "Matched",
+   "Cumulative total variation supplies the required monotone function. The finite readings give the error bound Lh and the stated one-jump guarantees.",
+   "The two integrands have bounded variation. The single-jump model, measurement bounds and endpoint condition for time estimation remain hypotheses.",
+   "Quadrature.finite_rule Quadrature.variation_control"
+  ],
+  [
+   "6.1",
+   30,
+   "Realizable profiles",
+   "Matched",
+   "Complex-linear recovery on the data space is equivalent to a bounded complex-linear left inverse under the realization hypotheses.",
+   "The realization and projection identities are hypotheses. Both the decoder and left inverse are bounded complex-linear maps.",
+   "ComplexRecovery.realizable_profiles"
+  ],
+  [
+   "6.2",
+   31,
+   "Inversion by contraction",
+   "Matched",
+   "Lean verifies the bounded state response, attraction, preservation of almost periodicity and iterative inverse with the specified gain.",
+   "The contraction and feedback bounds are hypotheses. The claim covers this nonlinear family.",
+   "Bohr.response Bohr.bohr_decoder Bohr.attraction"
+  ],
+  [
+   "6.3",
+   32,
+   "Recovery from expanding dynamics",
+   "Matched",
+   "Lean checks the causal error estimate and constructs the decoder for the full limiting profile from a noisy one-sided record.",
+   "The corrected dynamics must contract. A necessity theorem for arbitrary nonlinear systems is outside the claim.",
+   "causal_observer asymptotic_decoder"
+  ],
+  [
+   "6.4",
+   32,
+   "Complement property for a target",
+   "Matched",
+   "The complementary kernel test is equivalent to recovery of the target up to a common sign for real data.",
+   "No gap identified in the real criterion. Complex intensities appear separately.",
+   "target_phase_iff"
+  ],
+  [
+   "6.5",
+   33,
+   "Optimal real stability constant",
+   "Matched",
+   "The extremal squared constant is the minimum over partitions. Positivity is equivalent to recovery up to sign.",
+   "The paper uses the nonnegative square root of the certified squared constant.",
+   "normalized_phase_iff partition_optimum"
+  ],
+  [
+   "7.1",
+   34,
+   "Identification in fixed coordinates",
+   "Matched",
+   "Lean proves both directions for dense observation times, including identification of the full generator graph, by projections and reflection.",
+   "The alternative bounded-perturbation proof is optional. The identification theorem already has a proof.",
+   "ComplexFlow.calibrated_iff ComplexFlow.graph_dense"
+  ],
+  [
+   "7.2",
+   34,
+   "One unknown initial state",
+   "Matched",
+   "Injectivity and density of the orbit span characterize joint recovery of the initial state, semigroup and generator graph.",
+   "No gap identified with exact observations in the given coordinates.",
+   "ComplexFlow.single_unknown"
+  ],
+  [
+   "7.3",
+   34,
+   "Coordinate interchange",
+   "Matched",
+   "The probe and the sensor distinguish both coordinates at times 0 and 1. Swapping coordinates changes the group and preserves the observed probe at all times.",
+   "The reachable span and observation tests are exact over the complex numbers.",
+   "Coordinates.interchange"
+  ],
+  [
+   "8.1",
+   35,
+   "Visible Jordan orders",
+   "Matched",
+   "Lean proves the multiplicity tests, divisibility and the finite exceptional set of subspaces for generic probes.",
+   "No gap identified in the visible-order statement.",
+   "jordan_orders generic_probe sensor_dvd_iff"
+  ],
+  [
+   "8.2",
+   36,
+   "Multiplicity without a basis",
+   "Matched",
+   "The primary-level criterion checks each possible multiplicity using finitely many powers.",
+   "No gap identified in the stated multiplicity test.",
+   "strip_primary primary_level"
+  ],
+  [
+   "8.3",
+   36,
+   "Finite recurrence test",
+   "Matched",
+   "The first 2r samples determine the unique monic recurrence of least order for arbitrary vector sequences with a recurrence of order at most r, including the zero sequence.",
+   "The order bound r must be known. The reconstruction uses exact samples. A recurrence of order zero represents the polynomial 1.",
+   "Prefix.reconstruct"
+  ],
+  [
+   "8.4",
+   37,
+   "Two sampling clocks",
+   "Matched",
+   "Agreement on the finite rectangle implies equality of all outputs and visible polynomials. The archive also constructs a realization.",
+   "Exact data, the dimension bound and an irrational clock ratio are required. No uniform noise estimate is claimed.",
+   "mixed_clocks Realization.from_rectangle jordan_orders"
+  ],
+  [
+   "8.5",
+   37,
+   "Two silent axes",
+   "Matched",
+   "Expanding the product yields four strictly ordered frequencies with nonzero coefficients. The exact sine-product magnitude holds on the mixed grid for all integer indices.",
+   "Take r = √2 for the paper. The earlier proof establishes strict positivity off the axes for nonnegative indices.",
+   "Pictures.mixed Pictures.simple_modes Grid.visible"
+  ],
+  [
+   "8.6",
+   39,
+   "Joint kernels and finite logarithm",
+   "Matched",
+   "The common kernel at each positive order determines the generator action by a finite logarithm.",
+   "Lean uses multiplication by a right factor. Applying the identity to a single matrix column gives the vector formula.",
+   "Clocks.primary_recovery Clocks.finite_log_on"
+  ],
+  [
+   "8.7",
+   40,
+   "Instability at high frequencies",
+   "Matched",
+   "At every fixed finite set of times there are arbitrarily large angular frequencies with records arbitrarily close to the constant record. They agree exactly on the first clock.",
+   "The theorem covers finite mixed rectangles by choosing the finite index set to be the product of the two index ranges.",
+   "High.unstable"
+  ],
+  [
+   "8.8",
+   40,
+   "One collision and one Jordan chain",
+   "Matched",
+   "Lean proves rank three, both joint-kernel sequences, alias rejection and the model logarithm. It also bounds the Frobenius difference of the two recorded 3 × 3 matrices by 10⁻¹⁰.",
+   "The comparison uses the exact binary entries of this run. It makes no claim about the accuracy of arbitrary floating-point SVD calculations.",
+   "Recorded.frobenius JordanExample.rank_three JordanExample.fold JordanExample.kernels JordanExample.finite_log JordanExample.coordinate"
+  ]
+ ],
+ "other": [
+  [
+   "Fig. 1",
+   2,
+   "Midpoint thermometer",
+   "Matched",
+   "The derivative changes sign at (log 9)/8. Every other real time has strictly smaller midpoint reading for the two unit modes.",
+   "The proof concerns the exact peak. Decimal plot values are numerical illustrations.",
+   "Pictures.peak Rod.midpoint Rod.recover"
+  ],
+  [
+   "Prop. 2.3",
+   7,
+   "Alternative proof on the circle",
+   "Matched",
+   "The translating half-circle has a countable orthonormal sensor basis. Its full-period energy is exactly half the signal energy. The lower frame bound holds precisely for L > 1/2.",
+   "Uses the probability Haar measure on ℝ/ℤ. Complementary translates give the overlap estimate. The endpoint follows from missed shorter records and the energy bound.",
+   "HalfCircle.threshold HalfCircle.basis HalfCircle.coefficients HalfCircle.period HalfCircle.invisible HalfCircle.obstruction"
+  ],
+  [
+   "§3.1",
+   11,
+   "One time set, two spectra",
+   "Matched",
+   "Both spectra satisfy uniform Carleson separation. The first meets every scaled count. All sufficiently late windows for the second are empty, and the formal counting theorem gives opposite frame conclusions.",
+   "R starts at 4 and is squared at each step. The comparison uses the same integer sampling set and the stated weights in each case.",
+   "Separated.comparison Separated.geometry Separated.empty Separated.full"
+  ],
+  [
+   "§3.5",
+   13,
+   "Same radii, different phases",
+   "Matched",
+   "For any admissible r, the two equal-radius modes collide at even times. Replacing −r by ir gives two-sided bounds with the full dyadic tail. Lean proves separation for both tails and the 7/12 ratio.",
+   "The estimate uses normalized tail coordinates and absorbs nonzero mode weights into the two scalar coordinates. Successive differences prove the frame bounds directly.",
+   "Phases.comparison Phases.distinct Phases.tail Phases.range_t Phases.covered Phases.basis"
+  ],
+  [
+   "§4.3",
+   16,
+   "Nominal period with persistent errors",
+   "Matched",
+   "The tail estimate gives the claimed upper limit for persistent input and output errors. Two nominal profiles can cancel identically. The square-root phase has vanishing fixed-lag differences but no limiting period.",
+   "The state is the deviation from the periodic solution. The decoder uses the established block gain √N/α. The upper limit is expressed by eventual bounds at every positive slack.",
+   "Nominal.persistent Nominal.ambiguity Nominal.slow Nominal.no_profile Profile.sharp"
+  ],
+  [
+   "Fig. 2",
+   19,
+   "Profile and frequency gain",
+   "Matched",
+   "Lean checks decay of the transient, the displayed frequency band and the minimum gain 1/√10.",
+   "These statements concern the formulas behind the figure. The rendering and sampled decimal values are separate.",
+   "ProfileFigure.transient ProfileFigure.band ProfileFigure.minimum"
+  ],
+  [
+   "§4.5",
+   21,
+   "Starting observations late",
+   "Matched",
+   "The same Lipschitz constant works with a dense later half-line in continuous time or a full later tail in discrete time.",
+   "The observation set must satisfy the stated density or tail condition.",
+   "Samples.same_constant Samples.continuous Samples.discrete"
+  ],
+  [
+   "§4.7",
+   22,
+   "Nuisance variables and sparse mixtures",
+   "Matched",
+   "Projection preserves exactly the feasible lower bounds even for a nonclosed nuisance range. Each positive bound c is equivalent to a decoder with constant 1/c. Sparse secants and all restrictions to 2r columns have exactly the same lower bounds.",
+   "The column theorem gives the optimal constant by equality of the admissible lower bounds. Use the Euclidean coefficient norm for singular values.",
+   "Nuisance.eliminate Nuisance.decoder Nuisance.differences Nuisance.column_bounds linear_recovery"
+  ],
+  [
+   "§5",
+   23,
+   "From grid readings to residuals",
+   "Matched",
+   "Splitting the mild solution cancels the initial state and earlier events. The adjoint sensor gives the exact residual with noise at most 2σ and the correct half-open bin.",
+   "Use any finite event list through the right endpoint. The convolution integrals on the indicated intervals must exist.",
+   "Pulse.paired Pulse.split"
+  ],
+  [
+   "§5.1",
+   24,
+   "Detection and amplitude estimation",
+   "Matched",
+   "An order statistic for each component gives the stated complex error bound. The activity thresholds, midpoint guarantee, propagated sensor error and approximate amplitude fit all satisfy the paper’s bounds.",
+   "The detector uses a strict clean majority. The amplitude estimate assumes the inverse is Lipschitz on its range and the fit is within τ of optimal.",
+   "Median.med Median.components Median.activity Median.midpoint Median.amplitude Median.sensor"
+  ],
+  [
+   "§5.4",
+   25,
+   "Suppression of smooth backgrounds",
+   "Matched",
+   "The kth difference commutes with the bin integral. A local derivative bound B yields M‖g‖β^(k+1)B. The noise adds at most 2^(k+1)σ and the signed difference recovers the isolated bin to within their sum.",
+   "The next k bins must be inactive. The sensor lemma supplies the required norm bound for the composed semigroup and measurement.",
+   "Background.estimate Background.sensor Background.integrate"
+  ],
+  [
+   "§5.6",
+   26,
+   "Weak moment identities",
+   "Matched",
+   "The semigroup and sensor hypotheses imply integrated evolution and the drift identities.",
+   "The weak derivative identity is a sensor assumption. No proof that an arbitrary sensor satisfies it is required.",
+   "Mild.integrated_orbit Mild.drift Mild.convolution"
+  ],
+  [
+   "§6.6",
+   33,
+   "Complex intensity measurements",
+   "Matched",
+   "Matrix multiplication expands the difference of the two intensities. Vanishing measured differences determine the projected factors up to one common unit phase, including zero. A lower bound c gives Frobenius error at most 2ε/c for two fits.",
+   "The stability estimate is for lifted matrices. The measurement norm is the supremum over finitely many detectors.",
+   "LiftedData.criterion LiftedData.stability LiftedData.measure"
+  ],
+  [
+   "Thm. 7.1",
+   34,
+   "Alternative generator perturbation proof",
+   "Matched",
+   "Both failures of minimality give different strongly continuous evolutions with identical data. Lean proves both Duhamel identities, the generator shift for the rank-one case, the factorial bound and convergence of the perturbation series.",
+   "The rank-one perturbation is chosen so that K T(t) K = 0. The series then stops after the first correction. Zero data use exponential rescaling and both scalar identities.",
+   "Duhamel.reach Duhamel.observe Duhamel.both Duhamel.graph Duhamel.scale_both Duhamel.factorial Duhamel.converges"
+  ],
+  [
+   "§7.1",
+   34,
+   "Generator from dense times",
+   "Matched",
+   "The graph defined by a right derivative along dense times equals the full generator graph.",
+   "The argument uses the recovered state maps. Derivatives of sensor readings alone need not suffice.",
+   "ComplexFlow.graph_dense"
+  ],
+  [
+   "§8.3",
+   37,
+   "Error in fitted coefficients",
+   "Matched",
+   "The perturbed fit gives the printed bound when the operator error is below the lower bound.",
+   "This controls coefficients at a fixed order. It gives no general bound on splitting multiple roots.",
+   "perturbed_fit"
+  ],
+  [
+   "Fig. 3",
+   38,
+   "Zero pattern of the mixed grid",
+   "Matched",
+   "The grid is exactly zero on the axes and nonzero at every interior point.",
+   "The numerical magnitudes and complete four-mode representation are separate issues in Example 8.5.",
+   "Grid.visible Grid.interior"
+  ],
+  [
+   "§§8.5–8.7",
+   38,
+   "Hankel reconstruction",
+   "Matched",
+   "Exact finite arrays determine the induced shifts, the output for all times and the visible generator on the column space.",
+   "The finite search radius depends on the system. A uniform radius and a finite-precision algorithm lie outside this claim.",
+   "Hankel.shifts Pairs.reconstruction Realization.from_rectangle"
+  ],
+  [
+   "App. A",
+   49,
+   "Numerical illustrations",
+   "Numerical",
+   "The 23 Python tests passed. Lean verifies exact comparisons of saved scalar outputs for every illustration. It also checks the eight complex moment errors and the generator matrix difference.",
+   "Snapshots.lean checks the 23 recorded comparisons. These proofs cover the captured outputs. The simulations, quadrature, SVD and floating-point algorithms retain numerical status.",
+   "Snapshots.constant_input Snapshots.cyclic_grid Snapshots.observer_steps Snapshots.periodic Snapshots.windows Recorded.moment_errors Recorded.singular_values Recorded.block_values Recorded.fitted_times Recorded.measured Recorded.observer Recorded.frobenius"
+  ]
+ ]
+}
