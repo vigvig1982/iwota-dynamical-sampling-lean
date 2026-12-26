@@ -5,6 +5,14 @@ Vignon Oussa · Lean 4 supplement 9 · 25 December 2026
 
 This archive accompanies the revised Appendix A of the IWOTA 2026 manuscript. It contains the Lean project, its verification records and the code and data for the numerical illustrations. The companion PDF, `IWOTA-Lean-Certification-v9.pdf`, gives the mathematical statements and the scope of the checks by section. It is distributed separately.
 
+## Research prompt guide
+
+*From a Question to a Checked Proof* follows the paper from the observation-window problem through proof writing and Lean verification. It pairs seven original requests from the author's conversation with 22 reusable prompts reconstructed from the discussion, manuscript, progress tables and Lean files.
+
+* [Printable PDF](prompt-guide/What-Time-Reveals-Prompt-Guide.pdf) — Start on page 3 with a two-reading thermometer exercise. Pages 5–6 explore the uniform lower bound in Theorem 2.1.
+* [Interactive HTML](prompt-guide/What-Time-Reveals-Prompt-Guide.html) — Select **Download raw file** on GitHub, then open the saved file in a browser to copy prompts and their mathematical setup. It works offline.
+* [Editable Markdown](prompt-guide/What-Time-Reveals-Prompt-Guide.md) — Read the prompts on GitHub or adapt the starter prompt and progress table for your own project.
+
 ## What the checks establish
 
 The Lean kernel replayed 870 theorems and 28 lemmas in 69 modules. These include intermediate results and checks on recorded data. Dependencies in the individual reports are confined to `propext`, `Classical.choice` and `Quot.sound`. Lean verifies a formal proof against its declared hypotheses. The correspondence with the article is a mathematical assessment.
